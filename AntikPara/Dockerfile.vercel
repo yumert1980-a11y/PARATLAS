@@ -11,3 +11,5 @@ ENV ASPNETCORE_HTTP_PORTS=80
 ENTRYPOINT ["dotnet", "PARATLAS.dll"]
 
 # yeniden yayinla
+
+# tekrar
