@@ -1,0 +1,1412 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d19;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    height: 85px;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #090d18;
+    border-bottom: 1px solid #292638;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #f5bd59;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+    .logo span {
+        font-size: 30px;
+    }
+
+nav {
+    display: flex;
+    gap: 32px;
+}
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        transition: .3s;
+    }
+
+        nav a:hover {
+            color: #ffc45b;
+        }
+
+.nav-button,
+.main-button {
+    display: inline-block;
+    padding: 14px 25px;
+    background: linear-gradient(45deg, #e99c35, #ffdb7d);
+    color: #15101a;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 0 20px #e99c3540;
+    transition: .3s;
+}
+
+    .nav-button:hover,
+    .main-button:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 0 30px #e99c3590;
+    }
+
+.hero {
+    min-height: 500px;
+    padding: 75px 8%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background: radial-gradient(circle at 85% 30%, #382344 0%, transparent 35%), radial-gradient(circle at 10% 90%, #33213b 0%, transparent 40%), linear-gradient(110deg, #101629, #090d19 75%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 720px;
+}
+
+.subtitle {
+    color: #ffc45b;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.2;
+    margin: 25px 0;
+}
+
+    .hero h1 span {
+        display: block;
+        color: #ffc45b;
+    }
+
+.hero p {
+    max-width: 620px;
+    color: #c6c8d3;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.second-button {
+    color: white;
+    text-decoration: none;
+    border: 1px solid #ffc45b;
+    padding: 13px 22px;
+    border-radius: 30px;
+    transition: .3s;
+}
+
+    .second-button:hover {
+        background: #ffc45b;
+        color: #111;
+    }
+
+.coin-decoration {
+    position: absolute;
+    right: 9%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 330px;
+    height: 330px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f9d47b, #8a561b, #e8b64c);
+    box-shadow: 0 0 40px #dba34455, inset 0 0 0 12px #9a681f, inset 0 0 0 18px #f9d47b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: .9;
+}
+
+.coin-inner {
+    width: 82%;
+    height: 82%;
+    border: 3px dashed #6f4318;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #573515;
+    text-align: center;
+}
+
+    .coin-inner span {
+        font-size: 115px;
+    }
+
+    .coin-inner small {
+        font-weight: bold;
+        letter-spacing: 5px;
+    }
+
+.features {
+    padding: 30px 6%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.feature-card {
+    min-height: 120px;
+    padding: 22px;
+    border: 1px solid #51416a;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    color: white;
+    text-decoration: none;
+    transition: .3s;
+}
+
+    .feature-card:hover {
+        transform: translateY(-7px);
+        border-color: #ffc45b;
+    }
+
+    .feature-card > span {
+        font-size: 38px;
+    }
+
+    .feature-card h3 {
+        margin-bottom: 10px;
+        color: #ffc45b;
+    }
+
+    .feature-card p {
+        font-size: 13px;
+        color: #c3c5d0;
+        line-height: 1.5;
+    }
+
+.purple {
+    background: linear-gradient(135deg, #211735, #15152b);
+}
+
+.blue {
+    background: linear-gradient(135deg, #172c42, #17182c);
+}
+
+.orange {
+    background: linear-gradient(135deg, #392719, #21182b);
+}
+
+.pink {
+    background: linear-gradient(135deg, #351d36, #1c172c);
+}
+
+.civilizations {
+    padding: 65px 6%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+    .section-heading h2 {
+        font-family: Georgia, serif;
+        font-size: 32px;
+        color: #fff;
+        text-align: center;
+    }
+
+    .section-heading span {
+        width: 70px;
+        height: 2px;
+        background: #d99c42;
+    }
+
+.civilization-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.civilization-card {
+    height: 235px;
+    border-radius: 17px;
+    border: 1px solid #705334;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    position: relative;
+    transition: .3s;
+}
+
+    .civilization-card:hover {
+        transform: translateY(-7px);
+        border-color: #ffc45b;
+    }
+
+.ottoman {
+    background: linear-gradient(140deg, #563b27, #1c1829);
+}
+
+.seljuk {
+    background: linear-gradient(140deg, #243d55, #17182c);
+}
+
+.anatolian {
+    background: linear-gradient(140deg, #463526, #1b192d);
+}
+
+.gold {
+    background: linear-gradient(140deg, #705020, #24182a);
+}
+
+.card-symbol {
+    font-size: 55px;
+    color: #ffc45b;
+    opacity: .85;
+}
+
+.card-symbol img {
+    width: 90px;
+    height: 55px;
+    object-fit: contain;
+    object-position: center;
+}
+
+.card-content h3 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.card-content p {
+    color: #d3c6ae;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.card-content a {
+    color: #ffc45b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.collection {
+    padding: 85px 10%;
+    text-align: center;
+    background: linear-gradient(120deg, #17172d, #29203a);
+}
+
+    .collection h2 {
+        font-size: 35px;
+        margin: 20px 0;
+        font-family: Georgia, serif;
+    }
+
+    .collection p {
+        color: #c6c8d3;
+        margin-bottom: 30px;
+        line-height: 1.7;
+    }
+
+.about {
+    padding: 80px 10%;
+    text-align: center;
+    background: #11182a;
+}
+
+    .about h2 {
+        color: #ffc45b;
+        font-family: Georgia, serif;
+        margin-bottom: 22px;
+    }
+
+    .about p {
+        max-width: 750px;
+        margin: auto;
+        line-height: 1.8;
+        color: #c6c8d3;
+    }
+
+footer {
+    text-align: center;
+    padding: 35px;
+    background: #080d19;
+    color: #a8a8b5;
+    position: relative;
+    width: 100%;
+    clear :both;
+}
+
+    footer h3 {
+        color: #ffc45b;
+        margin-bottom: 12px;
+    }
+
+@media(max-width: 1000px) {
+    .coin-decoration {
+        width: 230px;
+        height: 230px;
+        right: 3%;
+        opacity: .3;
+    }
+
+    .features,
+    .civilization-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 650px) {
+    .navbar {
+        height: auto;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    nav {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 75px 7%;
+    }
+
+    .coin-decoration {
+        right: -80px;
+        opacity: .15;
+    }
+
+    .features,
+    .civilization-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+}
+/* PARA KATALOĞU */
+
+.search-form {
+    max-width: 850px;
+    margin: 35px auto 45px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+    .search-form input,
+    .search-form select {
+        padding: 16px;
+        background: #171e30;
+        border: 1px solid #66533b;
+        color: white;
+        border-radius: 10px;
+        font-size: 15px;
+        outline: none;
+    }
+
+    .search-form input {
+        flex: 1;
+        min-width: 220px;
+    }
+
+    .search-form select {
+        min-width: 160px;
+    }
+
+    .search-form button {
+        padding: 15px 25px;
+        border: none;
+        border-radius: 10px;
+        background: linear-gradient(45deg, #d99536, #ffda80);
+        color: #15101a;
+        font-weight: bold;
+        cursor: pointer;
+        transition: .3s;
+    }
+
+        .search-form button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 0 20px #e99c3580;
+        }
+
+.coin-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    text-align: left;
+}
+
+.coin-card {
+    background: linear-gradient(145deg, #1c2940, #29203a);
+    border: 1px solid #55445d;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+    .coin-card:hover {
+        transform: translateY(-7px);
+        border-color: #ffc45b;
+    }
+
+.coin-image {
+    height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 90px;
+    background: radial-gradient(circle, #594329, #15192b);
+}
+
+.coin-info {
+    padding: 23px;
+}
+
+.coin-period {
+    color: #ffc45b;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+.coin-info h3 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+.coin-info p {
+    color: #c4cad7;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.coin-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+    .coin-details span {
+        background: #101729;
+        color: #e8c47f;
+        padding: 8px 11px;
+        border-radius: 8px;
+        font-size: 12px;
+    }
+
+.no-result {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #ffc45b;
+    padding: 30px;
+}
+
+@media(max-width: 850px) {
+    .coin-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 550px) {
+    .coin-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search-form {
+        flex-direction: column;
+    }
+
+        .search-form input,
+        .search-form select,
+        .search-form button {
+            width: 100%;
+        }
+}
+.real-coin {
+    width: 100%;
+    max-width: 320px;
+    height: 280px;
+    object-fit: contain;
+    border-radius: 15px;
+    background: #111827;
+    padding: 10px;
+}
+.history-map-page {
+    color: #e8dfc5;
+    padding: 25px;
+}
+
+.map-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+    align-items: center;
+}
+
+    .map-controls select {
+        background: #172033;
+        color: #f0d58a;
+        border: 1px solid #b99850;
+        padding: 10px;
+        border-radius: 8px;
+    }
+
+#historyMap {
+    width: 100%;
+    height: 550px;
+    border: 1px solid #b99850;
+    border-radius: 12px;
+    z-index: 1;
+}
+
+/* ANTIK PARA - HARITA SAYFASI TASARIMI */
+
+body {
+    background: #0b1020;
+    color: #f2ead8;
+}
+
+/* Üst navigasyon */
+.antik-navbar {
+    background: linear-gradient(90deg, #0b1224, #19152c) !important;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3);
+}
+
+    .antik-navbar .navbar-brand,
+    .antik-navbar .nav-link {
+        color: #f2e5c5 !important;
+        font-weight: 600;
+        transition: color 0.2s ease;
+    }
+
+        .antik-navbar .nav-link:hover {
+            color: #e9bd61 !important;
+        }
+
+        .antik-navbar .navbar-brand:hover {
+            color: #e9bd61 !important;
+        }
+
+/* Harita ana alanı */
+.history-map-page {
+    width: calc(100% - 40px);
+    max-width: 1200px;
+    position: static;
+    left: auto;
+    transform: none;
+    margin: 35px auto;
+    padding: 35px;
+    color: #f2ead8;
+    background: linear-gradient(135deg, #111a2e, #1b1830);
+    border: 1px solid rgba(212, 175, 55, 0.25);
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+    box-sizing: border-box;
+}
+
+    /* Başlık */
+    .history-map-page h1 {
+        color: #f1d18a;
+        font-family: Georgia, serif;
+        font-weight: bold;
+        margin-bottom: 12px;
+    }
+
+    .history-map-page p {
+        color: #c9c2b2;
+    }
+
+/* Seçim alanları */
+.map-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    margin: 24px 0;
+}
+
+    .map-controls label {
+        color: #e8cb83;
+        font-weight: 600;
+    }
+
+    .map-controls select {
+        background: #111a2e;
+        color: #f2dfae;
+        border: 1px solid #b9954d;
+        padding: 10px 15px;
+        border-radius: 9px;
+    }
+
+/* Harita çerçevesi */
+#historyMap {
+    width: 100%;
+    height: 580px;
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    z-index: 1;
+}
+
+/* Harita bilgi alanı */
+#mapInfo {
+    margin-top: 18px;
+    color: #e5c77e;
+    font-weight: 600;
+}
+
+/* Telefon ve küçük ekranlar */
+@media (max-width: 768px) {
+    .history-map-page {
+        margin: 15px auto;
+        padding: 18px;
+    }
+
+    #historyMap {
+        height: 420px;
+    }
+}
+/* AntikPara tarihî harita sayfası */
+.history-map-page {
+    max-width: 1250px;
+    margin: 45px auto;
+    padding: 40px;
+    color: #f5ead2;
+    background: linear-gradient(120deg, #101a31, #21172f);
+    border: 1px solid rgba(220, 177, 86, 0.25);
+    border-radius: 22px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+    .history-map-page h1 {
+        color: #f0c66e;
+        font-family: Georgia, serif;
+        font-size: 38px;
+        font-weight: bold;
+    }
+
+    .history-map-page > p {
+        color: #d2c8b7;
+        margin-bottom: 28px;
+    }
+
+.map-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 25px;
+}
+
+    .map-controls label {
+        color: #e8c477;
+        font-weight: 600;
+    }
+
+    .map-controls select {
+        background: #111a2d;
+        color: #f5e5c1;
+        border: 1px solid #c69d50;
+        border-radius: 10px;
+        padding: 10px 15px;
+    }
+
+#historyMap {
+    width: 100%;
+    height: 580px;
+    border: 2px solid rgba(220, 177, 86, 0.4);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+#mapInfo {
+    color: #e8c477;
+    margin-top: 20px;
+    font-weight: 600;
+}
+.shared-header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 9999;
+    background: #0b1020;
+}
+.main-header {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 5%;
+    background: #080d1c;
+    border-bottom: 1px solid rgba(212, 165, 55, 0.3);
+}
+
+    .main-header .logo {
+        color: #e8b94f;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+    .main-header .main-nav {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+    }
+
+        .main-header .main-nav a {
+            color: #f5f0e5;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+            .main-header .main-nav a:hover {
+                color: #e8b94f;
+            }
+
+    .main-header .nav-button {
+        background: #e8b94f;
+        color: #151515;
+        padding: 12px 22px;
+        border-radius: 25px;
+        text-decoration: none;
+    }
+.history-map-page {
+    width: min(1400px, 96%);
+    margin: 40px auto;
+    padding: 35px;
+    background: linear-gradient(135deg, #101a32, #17152b);
+    border: 1px solid rgba(212, 165, 55, 0.2);
+    border-radius: 24px;
+    box-sizing: border-box;
+}
+
+    .history-map-page h1 {
+        color: #f2c66d;
+        font-size: 36px;
+        margin-bottom: 12px;
+    }
+
+    .history-map-page p {
+        color: #e5e1d8;
+    }
+
+#historyMap {
+    width: 100%;
+    height: 550px;
+    margin-top: 25px;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.map-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+    .map-controls label {
+        color: #f2c66d;
+    }
+
+    .map-controls select {
+        padding: 10px 15px;
+        border-radius: 10px;
+        background: #101a32;
+        color: white;
+        border: 1px solid #c99b3b;
+    }
+
+@media (max-width: 768px) {
+    .history-map-page {
+        width: 95%;
+        padding: 18px;
+        margin: 25px auto;
+    }
+
+        .history-map-page h1 {
+            font-size: 27px;
+        }
+
+    #historyMap {
+        height: 400px;
+    }
+}
+html, body {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+    body > .container {
+        flex: 1 0 auto;
+    }
+
+footer {
+    flex-shrink: 0;
+    margin-top: auto;
+}
+.page-content {
+    width: 100%;
+    max-width: 100%;
+    flex: 1 0 auto;
+    padding: 0;
+    margin: 0;
+}
+
+    .page-content main {
+        width: 100%;
+        max-width: 100%;
+    }
+.history-map-page {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 25px 20px;
+}
+
+#historyMap {
+    width: 100%;
+    max-width: 1100px;
+    height: 550px;
+    margin: 25px auto;
+    display: block;
+    border-radius: 12px;
+}
+.history-map-page #historyMap {
+    width: 100%;
+    height: 550px;
+    max-width: 100%;
+    margin: 25px auto;
+    display: block;
+    box-sizing: border-box;
+}
+
+/* =====================================
+   PARATLAS - PARA DETAY SAYFASI
+===================================== */
+
+.coin-detail-body {
+    background: radial-gradient(ellipse at top, rgba(31, 49, 68, 0.75), transparent 55%), #090e14;
+    color: #eee8da;
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+    /* ÜST MENÜ */
+
+    .coin-detail-body .navbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 22px 7%;
+        background: rgba(9, 14, 20, 0.95);
+        border-bottom: 1px solid rgba(202, 166, 93, 0.25);
+    }
+
+    .coin-detail-body .logo {
+        color: #d5b36b;
+        font-size: 23px;
+        font-weight: 700;
+        text-decoration: none;
+        letter-spacing: 1px;
+    }
+
+    .coin-detail-body .navbar nav {
+        display: flex;
+        gap: 30px;
+    }
+
+        .coin-detail-body .navbar nav a {
+            color: #d5d2c9;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+            .coin-detail-body .navbar nav a:hover {
+                color: #d5b36b;
+            }
+
+    .coin-detail-body .nav-button {
+        color: #10151c;
+        background: #d5b36b;
+        border: 1px solid #b99a59;
+        padding: 10px 20px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: 700;
+        transition: 0.3s;
+    }
+
+        .coin-detail-body .nav-button:hover {
+            background: #b99a59;
+            color: #10151c;
+        }
+
+    /* ANA ALAN */
+
+    .coin-detail-body .detail-page {
+        max-width: 1200px;
+        width: 90%;
+        margin: auto;
+        padding: 55px 0 90px;
+    }
+
+/* BAŞLIK */
+
+.coin-title-section {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.detail-subtitle,
+.section-heading span {
+    color: #c7a45f;
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+.coin-title-section h1 {
+    color: #e4c783;
+    font-size: clamp(30px, 5vw, 48px);
+    margin: 15px 0 10px;
+    font-weight: 600;
+}
+
+.coin-title-section p {
+    color: #aeb5bd;
+    font-size: 16px;
+}
+
+/* PARA GÖRSELLERİ */
+
+.coin-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    margin-bottom: 80px;
+}
+
+.coin-gallery-card {
+    text-align: center;
+    padding: 22px;
+    background: linear-gradient(145deg, #172331, #101820);
+    border: 1px solid rgba(202, 166, 93, 0.3);
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.coin-photo {
+    height: 340px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background: radial-gradient(circle, #34404b, #101820 75%);
+    border-radius: 8px;
+    padding: 15px;
+}
+
+    .coin-photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        transition: transform 0.4s ease;
+    }
+
+        .coin-photo img:hover {
+            transform: scale(1.06);
+        }
+
+.coin-gallery-card h3 {
+    color: #e0c17c;
+    margin: 20px 0 5px;
+    font-size: 20px;
+}
+
+.coin-gallery-card > span {
+    color: #929ba5;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.coin-image-placeholder {
+    color: #c7a45f;
+    text-align: center;
+}
+
+    .coin-image-placeholder span {
+        font-size: 45px;
+    }
+
+    .coin-image-placeholder p {
+        color: #aeb5bd;
+        font-size: 13px;
+    }
+
+/* TARİHÎ AÇIKLAMA */
+
+.coin-history-section,
+.coin-specifications {
+    background: linear-gradient(145deg, #172331, #101820);
+    border: 1px solid rgba(202, 166, 93, 0.25);
+    border-radius: 12px;
+    padding: 40px;
+    margin-bottom: 35px;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+    .section-heading h2 {
+        color: #e4c783;
+        font-size: 30px;
+        margin-top: 12px;
+        font-weight: 600;
+    }
+
+.coin-history-content {
+    border-left: 3px solid #b99a59;
+    padding: 5px 0 5px 25px;
+}
+
+    .coin-history-content p {
+        color: #c4cbd2;
+        font-size: 16px;
+        line-height: 2;
+        margin: 0;
+    }
+
+/* TEKNİK ÖZELLİKLER */
+
+.specification-table {
+    display: flex;
+    flex-direction: column;
+}
+
+.specification-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 5px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+    .specification-row:last-child {
+        border-bottom: none;
+    }
+
+    .specification-row span {
+        color: #aeb5bd;
+        font-size: 15px;
+    }
+
+    .specification-row strong {
+        color: #e4c783;
+        font-size: 15px;
+        text-align: right;
+    }
+
+/* KATALOĞA DÖN */
+
+.detail-return {
+    text-align: center;
+    margin-top: 50px;
+}
+
+    .detail-return a,
+    .not-found a {
+        display: inline-block;
+        color: #111820;
+        background: #c7a45f;
+        padding: 14px 28px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+
+        .detail-return a:hover,
+        .not-found a:hover {
+            background: #e4c783;
+            transform: translateY(-3px);
+        }
+
+/* PARA BULUNAMADI */
+
+.not-found {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+    .not-found h1 {
+        color: #e4c783;
+        font-size: 36px;
+    }
+
+    .not-found p {
+        color: #aeb5bd;
+        margin: 20px 0 30px;
+    }
+
+/* ALT BİLGİ */
+
+.detail-footer {
+    text-align: center;
+    padding: 35px 15px;
+    background: #080c11;
+    border-top: 1px solid rgba(202, 166, 93, 0.25);
+}
+
+    .detail-footer h3 {
+        color: #d5b36b;
+        letter-spacing: 2px;
+    }
+
+    .detail-footer p {
+        color: #929ba5;
+        font-size: 13px;
+    }
+
+/* MOBİL UYUMLULUK */
+
+@media (max-width: 768px) {
+
+    .coin-detail-body .navbar {
+        flex-wrap: wrap;
+        gap: 18px;
+        justify-content: center;
+    }
+
+        .coin-detail-body .navbar nav {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+    .coin-gallery {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .coin-photo {
+        height: 280px;
+    }
+
+    .coin-history-section,
+    .coin-specifications {
+        padding: 25px 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .specification-row {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+        .specification-row strong {
+            text-align: left;
+        }
+}
+/* TAMAMI TIKLANABİLİR PARA KARTI */
+
+.coin-card-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    height: 100%;
+}
+
+    .coin-card-link .coin-card {
+        height: 100%;
+        cursor: pointer;
+        transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+
+    .coin-card-link:hover .coin-card {
+        transform: translateY(-6px);
+        border-color: #d5b36b;
+    }
+
+    .coin-card-link:focus-visible {
+        outline: 2px solid #d5b36b;
+        outline-offset: 4px;
+        border-radius: 12px;
+    }
+
+    .coin-card-link .detail-button {
+        text-decoration: underline;
+    }
+.history-table {
+    margin-top: 25px;
+    padding: 20px;
+    color: #eee;
+    background: #15172d;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 14px;
+    overflow-x: auto;
+}
+
+    .history-table h2 {
+        color: #e6c477;
+        margin-bottom: 18px;
+    }
+
+    .history-table table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    .history-table th,
+    .history-table td {
+        padding: 13px;
+        text-align: left;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .history-table th {
+        color: #e6c477;
+        background: rgba(212, 175, 55, 0.08);
+    }
+
+    .history-table tr:hover {
+        background: rgba(212, 175, 55, 0.06);
+    }
+/* Para katalog kartı görsel düzeni */
+.coin-image {
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #172333;
+    border-radius: 12px 12px 0 0;
+}
+
+    .coin-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        display: block;
+        padding: 12px;
+    }
+
+#historyMap {
+    width: 100%;
+    height: 600px;
+    margin-top: 25px;
+    border-radius: 12px;
+    z-index: 1;
+}
+/* Öne çıkan dönem kartları - bayrak hizalama */
+.period-card {
+    position: relative;
+}
+
+    .period-card img {
+        position: absolute;
+        top: 18px;
+        left: 18px;
+        width: 90px;
+        height: 55px;
+        object-fit: contain;
+        object-position: left top;
+    }
+
+.coin-decoration {
+    width: 400px;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    outline: none;
+    overflow: hidden;
+}
+
+    .coin-decoration img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+        display: block;
+        background: transparent;
+        border: none;
+        box-shadow: none;
+    }
+    .coin-caption {
+    width: 100%;
+    margin-top: 105px;
+    text-align: center;
+    color: #f0dfb0;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    line-height: 1.4;
+}

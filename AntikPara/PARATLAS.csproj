@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="wwwroot\images\ottoman\**" />
+    <Compile Remove="wwwroot\images\seljuk\**" />
+    <Content Remove="wwwroot\images\ottoman\**" />
+    <Content Remove="wwwroot\images\seljuk\**" />
+    <EmbeddedResource Remove="wwwroot\images\ottoman\**" />
+    <EmbeddedResource Remove="wwwroot\images\seljuk\**" />
+    <None Remove="wwwroot\images\ottoman\**" />
+    <None Remove="wwwroot\images\seljuk\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\images\anadolu-selcuklu\" />
+    <Folder Include="wwwroot\images\turkiye-cumhurieti\" />
+    <Folder Include="wwwroot\images\osmanli\" />
+    <Folder Include="wwwroot\maps\buyuk-selcuklu\" />
+    <Folder Include="wwwroot\images\bayrak\" />
+  </ItemGroup>
+
+</Project>

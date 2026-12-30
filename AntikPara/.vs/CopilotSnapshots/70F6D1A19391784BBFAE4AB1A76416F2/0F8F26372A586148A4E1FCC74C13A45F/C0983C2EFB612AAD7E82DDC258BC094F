@@ -1,0 +1,273 @@
+﻿@page
+@model AntikPara.Pages.IndexModel
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANTİK PARA | Selçuklu, Osmanlı ve Osmanlı Sonrası Türkiye</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="/" class="logo">
+            <span>🏛</span> ANTİK PARA
+        </a>
+
+        <nav>
+            <a href="/">Ana Sayfa</a>
+            <a href="#uygarliklar">Uygarlıklar</a>
+            <a href="#koleksiyon">Para Kataloğu</a>
+            <a href="/harita">Tarihi Harita</a>
+            <a href="#hakkimizda">Hakkımızda</a>
+        </nav>
+
+        <a href="/#koleksiyon" class="nav-button">Keşfet →</a>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="coin-decoration">
+                <div class="coin-inner">
+                    <span>☪</span>
+                    <small>OSMANLI</small>
+                </div>
+            </div>
+
+            <div class="hero-content">
+                <span class="subtitle">
+                    TÜRK TARİHİNİN PARA HAZİNELERİ
+                </span>
+
+                <h1>
+                    Selçuklu, Osmanlı ve Osmanlı Sonrası Türkiye'nin  
+                    <span>Paralarını Keşfet</span>
+                </h1>
+
+                <p>
+                    Sultanların izlerini taşıyan sikkeler,
+                    geçmişin ekonomisi ve yüzyıllara
+                    uzanan para kültürü...
+                    Hepsi burada.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#koleksiyon" class="main-button">
+                        Paraları İncele →
+                    </a>
+
+                    <a href="#hakkimizda" class="second-button">
+                        Projeyi Tanı
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+
+            <a href="#uygarliklar" class="feature-card purple">
+                <span>🏛</span>
+                <div>
+                    <h3>Uygarlıklar</h3>
+                    <p>Selçuklu, Osmanlı ve Osmanlı Sonrası Türkiye tarihini keşfet.</p>
+                </div>
+            </a>
+
+            <a href="#koleksiyon" class="feature-card blue">
+                <span>🪙</span>
+                <div>
+                    <h3>Para Kataloğu</h3>
+                    <p>Tarihî sikkeleri ve özelliklerini incele.</p>
+                </div>
+            </a>
+
+            <a href="#hakkimizda" class="feature-card orange">
+                <span>📖</span>
+                <div>
+                    <h3>Tarih ve Ekonomi</h3>
+                    <p>Paraların ardındaki hikâyeleri öğren.</p>
+                </div>
+            </a>
+
+            <a href="#koleksiyon" class="feature-card pink">
+                <span>🔍</span>
+                <div>
+                    <h3>Özel Paralar</h3>
+                    <p>Farklı dönemlerden sikke örnekleri.</p>
+                </div>
+            </a>
+
+        </section>
+
+        <section class="civilizations" id="uygarliklar">
+
+            <div class="section-heading">
+                <span></span>
+                <h2>Öne Çıkan Dönemler</h2>
+                <span></span>
+            </div>
+
+            <div class="civilization-grid">
+
+                @foreach (var uygarlik in Model.Uygarliklar)
+                {
+                    <a class="civilization-card @uygarlik.Sinif"
+                     style="display:block; text-decoration:none; color:inherit;"
+                     href="/?Donem=@Uri.EscapeDataString(
+                     uygarlik.Sinif == "seljuk" ? "Büyük Selçuklu" :
+                     uygarlik.Sinif == "anatolian" ? "Anadolu Selçuklu" :
+                     uygarlik.Sinif == "ottoman" ? "Osmanlı" :
+                     "Osmanlı Sonrası Türkiye")#koleksiyon">
+
+                        <div class="card-symbol">
+                            @uygarlik.Emoji
+                        </div>
+
+                        <div class="card-content">
+                            <h3>@uygarlik.Ad</h3>
+                            <p>@uygarlik.Tarih</p>
+                            
+                        </div>
+
+                    </a>
+                }
+
+            </div>
+
+        </section>
+
+        <section class="collection" id="koleksiyon">
+
+            <span class="subtitle">TARİHÎ SİKKE ARŞİVİ</span>
+
+            <h2>Para Koleksiyonunu Keşfet</h2>
+
+            <p>
+                Selçuklu, Osmanlı ve Osmanlı Sonrası Türkiye dönemlerine ait tarihî paraları ara ve incele.
+            </p>
+
+            <form method="get" action="/#koleksiyon" class="search-form">
+
+                <input type="text"
+                       name="Ara"
+                       value="@Model.Ara"
+                       placeholder="Örneğin: Akçe, Dirhem, Kuruş..." />
+
+                <select name="Donem">
+                    <option value="">Bütün Devletler</option>
+                    <option value="Osmanlı Devleti"
+                            selected="@(Model.Donem == "Osmanlı Devleti")">
+                        Osmanlı
+                    </option>
+                    <option value="Büyük Selçuklu"
+                            selected="@(Model.Donem == "Büyük Selçuklu")">
+                        Büyük Selçuklu
+                    </option>
+                    <option value="Anadolu Selçuklu Devleti"
+                            selected="@(Model.Donem == "Anadolu Selçuklu Devleti")">
+                        Anadolu Selçuklu
+                    </option>
+                    <option value="Türkiye Cumhuriyeti"
+                            selected="@(Model.Donem == "Türkiye Cumhuriyeti")">
+                        Türkiye Cumhuriyeti
+                    </option>
+                </select>
+
+                @if (Model.Donem == "Büyük Selçuklu" ||
+                 Model.Donem == "Anadolu Selçuklu Devleti")
+                {
+                    <select name="ParaTuru">
+                        <option value="">Bütün Para Türleri</option>
+                        <option value="Fels" selected="@(Model.ParaTuru == "Fels")">Fels</option>
+                        <option value="Dirhem" selected="@(Model.ParaTuru == "Dirhem")">Dirhem</option>
+                        <option value="Dinar" selected="@(Model.ParaTuru == "Dinar")">Dinar</option>
+                    </select>
+                }
+
+                <button type="submit">Ara 🔍</button>
+
+            </form>
+
+            <div class="coin-grid">
+
+                @foreach (var para in Model.Paralar)
+{
+    <a href="/Details?id=@para.Id" class="coin-card-link">
+        <article class="coin-card">
+
+            <div class="coin-image">
+                @if (!string.IsNullOrEmpty(para.OnYuzGorsel))
+                {
+                    <img src="@para.OnYuzGorsel" alt="@para.Ad" />
+                }
+                                else if (!string.IsNullOrEmpty(para.ikiYuzGorsel))
+                                {
+                                    <img src="~/images/buyuk-selcuklu/@para.ikiYuzGorsel"
+                                         alt="@para.Ad" />
+                                }
+                                else
+                                {
+                                    <span>🏛</span>
+                                }
+            </div>
+
+            <div class="coin-info">
+                <span class="coin-period">
+                    @para.Donem
+                </span>
+
+                <h3>@para.Ad</h3>
+
+                <p>@para.Aciklama</p>
+
+                <div class="coin-details">
+                    <span>Tür: @para.Tur</span>
+                    <span>Maden: @para.Maden</span>
+                    <span class="detail-button">
+                        Detayları İncele →
+                    </span>
+                </div>
+            </div>
+
+        </article>
+    </a>
+}
+
+                @if (Model.Paralar.Count == 0)
+                {
+                    <p class="no-result">
+                        Aradığın özellikte bir para bulunamadı.
+                    </p>
+                }
+
+            </div>
+
+        </section>
+
+        <section class="about" id="hakkimizda">
+            <h2>Geçmişin İzlerini Geleceğe Taşıyoruz</h2>
+
+            <p>
+                ANTİK PARA, Selçuklu, Osmanlı ve Osmanlı Sonrası Türkiye devleti dönemlerinde
+                kullanılan paraları, hükümdarları ve
+                tarihî gelişmeleri tanıtmak amacıyla
+                hazırlanmış dijital bir arşiv projesidir.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>🏛 ANTİK PARA</h3>
+        <p>Türk Para Tarihi Dijital Arşivi © 2026</p>
+    </footer>
+
+</body>
+</html>

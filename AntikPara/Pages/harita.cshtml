@@ -1,0 +1,48 @@
+@page
+<link rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+@{
+    ViewData["Title"] = "Tarihî Siyasi Harita";
+}
+
+<link rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<header class="main-header">
+    <a href="/" class="logo">
+        <span>??</span> PARATLAS
+    </a>
+
+    <nav class="main-nav">
+        <a href="/">Ana Sayfa</a>
+        <a href="/#uygarliklar">Uygarlýklar</a>
+        <a href="/#koleksiyon">Para Kataloðu</a>
+        <a href="/Harita">Tarihî Harita</a>
+        <a href="/#hakkimizda">Hakkýmýzda</a>
+    </nav>
+
+    <a href="/#koleksiyon" class="nav-button">Keþfet ›</a>
+</header>
+    <div class="history-map-page">
+        <h1>Tarihî Siyasi Harita</h1>
+        <p>Selçuklu, Osmanlý ve Türkiye devletlerinin tarihî sýnýrlarýný keþfet.</p>
+
+    <div class="map-controls">
+
+        <label for="stateSelect">Devlet seç:</label>
+        <select id="stateSelect">
+            <option value="" selected>Devlet seçiniz</option>
+            <option value="buyuk-selcuklu">Büyük Selçuklu Devleti</option>
+            <option value="anadolu-selcuklu">Anadolu Selçuklu Devleti</option>
+            <option value="osmanli">Osmanlý Ýmparatorluðu</option>
+        </select>
+
+    </div>
+    
+
+
+
+    <div id="historyMap"></div>
+    <div id="mapInfo"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="~/js/harita.js" asp-append-version="true"></script>

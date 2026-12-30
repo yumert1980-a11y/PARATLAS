@@ -1,0 +1,250 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|c:\\users\\afra azra\\source\\repos\\antikpara\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|solutionrelative:pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|c:\\users\\afra azra\\source\\repos\\antikpara\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|c:\\users\\afra azra\\source\\repos\\antikpara\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|c:\\users\\afra azra\\source\\repos\\antikpara\\pages\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|solutionrelative:pages\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|c:\\users\\afra azra\\source\\repos\\antikpara\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|c:\\users\\afra azra\\source\\repos\\antikpara\\pages\\harita.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|solutionrelative:pages\\harita.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|c:\\users\\afra azra\\source\\repos\\antikpara\\pages\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|solutionrelative:pages\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|c:\\users\\afra azra\\source\\repos\\antikpara\\wwwroot\\js\\harita.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|solutionrelative:wwwroot\\js\\harita.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|c:\\users\\afra azra\\source\\repos\\antikpara\\pages\\harita.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|solutionrelative:pages\\harita.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|c:\\users\\afra azra\\source\\repos\\antikpara\\wwwroot\\maps\\buyuk-selcuklu\\en-genis-siniri.geojson||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|solutionrelative:wwwroot\\maps\\buyuk-selcuklu\\en-genis-siniri.geojson||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|c:\\users\\afra azra\\source\\repos\\antikpara\\wwwroot\\maps\\osmanli\\en-genis-siniri.geojson||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|solutionrelative:wwwroot\\maps\\osmanli\\en-genis-siniri.geojson||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|c:\\users\\afra azra\\source\\repos\\antikpara\\pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|solutionrelative:pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|c:\\users\\afra azra\\source\\repos\\antikpara\\wwwroot\\maps\\anadolu-selcuklu\\en-genis-siniri.geojson||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{12353238-9DF1-CDED-893F-05C9CC657C90}|AntikPara.csproj|solutionrelative:wwwroot\\maps\\anadolu-selcuklu\\en-genis-siniri.geojson||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAEAFAAAAAAAAAAAqwIMFAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-13T10:41:40.126Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\Pages\\Details.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Details.cshtml",
+              "ToolTip": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\Pages\\Details.cshtml",
+              "RelativeToolTip": "Pages\\Details.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwAwAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-13T10:57:26.969Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "en-genis-siniri.geojson",
+              "DocumentMoniker": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\wwwroot\\maps\\buyuk-selcuklu\\en-genis-siniri.geojson",
+              "RelativeDocumentMoniker": "wwwroot\\maps\\buyuk-selcuklu\\en-genis-siniri.geojson",
+              "ToolTip": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\wwwroot\\maps\\buyuk-selcuklu\\en-genis-siniri.geojson",
+              "RelativeToolTip": "wwwroot\\maps\\buyuk-selcuklu\\en-genis-siniri.geojson",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAD6RwAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-18T07:58:21.306Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "harita.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\Pages\\harita.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\harita.cshtml.cs",
+              "ToolTip": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\Pages\\harita.cshtml.cs",
+              "RelativeToolTip": "Pages\\harita.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T07:29:57.188Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAmwHwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T07:09:38.218Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T10:20:01.303Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAIwBwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-18T11:22:35.703Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\Pages\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Details.cshtml.cs",
+              "ToolTip": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\Pages\\Details.cshtml.cs",
+              "RelativeToolTip": "Pages\\Details.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T12:16:53.426Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "harita.cshtml",
+              "DocumentMoniker": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\Pages\\harita.cshtml",
+              "RelativeDocumentMoniker": "Pages\\harita.cshtml",
+              "ToolTip": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\Pages\\harita.cshtml",
+              "RelativeToolTip": "Pages\\harita.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T13:08:58.676Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "harita.js",
+              "DocumentMoniker": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\wwwroot\\js\\harita.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\harita.js",
+              "ToolTip": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\wwwroot\\js\\harita.js",
+              "RelativeToolTip": "wwwroot\\js\\harita.js",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAwCwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-11-26T13:06:38.179Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "en-genis-siniri.geojson",
+              "DocumentMoniker": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\wwwroot\\maps\\osmanli\\en-genis-siniri.geojson",
+              "RelativeDocumentMoniker": "wwwroot\\maps\\osmanli\\en-genis-siniri.geojson",
+              "ToolTip": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\wwwroot\\maps\\osmanli\\en-genis-siniri.geojson",
+              "RelativeToolTip": "wwwroot\\maps\\osmanli\\en-genis-siniri.geojson",
+              "ViewState": "AgIAAJqzAAAAAAAAAAAAAJqzAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-24T07:32:06.683Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "en-genis-siniri.geojson",
+              "DocumentMoniker": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\wwwroot\\maps\\anadolu-selcuklu\\en-genis-siniri.geojson",
+              "RelativeDocumentMoniker": "wwwroot\\maps\\anadolu-selcuklu\\en-genis-siniri.geojson",
+              "ToolTip": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\wwwroot\\maps\\anadolu-selcuklu\\en-genis-siniri.geojson",
+              "RelativeToolTip": "wwwroot\\maps\\anadolu-selcuklu\\en-genis-siniri.geojson",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-18T08:12:53.163Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\AFRA AZRA\\source\\repos\\AntikPara\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-18T11:22:30.845Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

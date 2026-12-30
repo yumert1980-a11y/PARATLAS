@@ -1,0 +1,177 @@
+﻿@page
+@model AntikPara.Pages.DetailsModel
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>@(Model.SecilenPara?.Ad ?? "Para Bulunamadı") | ANTİK PARA</title>
+
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+
+<body class="coin-detail-body">
+
+    <header class="navbar">
+        <a href="/" class="logo">
+            <span>🏛</span> ANTİK PARA
+        </a>
+
+        <nav>
+            <a href="/">Ana Sayfa</a>
+            <a href="#uygarliklar">Uygarlıklar</a>
+            <a href="#koleksiyon">Para Kataloğu</a>
+            <a href="/harita">Tarihi Harita</a>
+            <a href="#hakkimizda">Hakkımızda</a>
+        </nav>
+
+        <a href="/Index#koleksiyon" class="nav-button">Keşfet →</a>
+    </header>
+
+    <main class="detail-page">
+
+        @if (Model.SecilenPara != null)
+        {
+            <!-- PARA BAŞLIĞI -->
+            <section class="coin-title-section">
+                <span class="detail-subtitle">TARİHÎ PARA ARŞİVİ</span>
+
+                <h1>@Model.SecilenPara.Ad</h1>
+
+                <p>@Model.SecilenPara.Devlet</p>
+            </section>
+
+            <!-- PARA GÖRSELLERİ -->
+            <section class="coin-gallery">
+
+                <div class="coin-gallery-card">
+                    <div class="coin-photo">
+                        @if (!string.IsNullOrWhiteSpace(Model.SecilenPara.OnYuzGorsel))
+                        {
+                            <img src="/image/buyuk-selcuklu/@Model.SecilenPara.OnYuzGorsel"
+                                 alt="@Model.SecilenPara.Ad - Ön yüz" />
+                        }
+                        else
+                        {
+                            <div class="coin-image-placeholder">
+                                <span>🏛</span>
+                                <p>Ön yüz görseli henüz eklenmedi.</p>
+                            </div>
+                        }
+                    </div>
+
+                    <h3>Ön Yüz</h3>
+                    <span>Obverse</span>
+                </div>
+
+                <div class="coin-gallery-card">
+                    <div class="coin-photo">
+                        @if (!string.IsNullOrWhiteSpace(Model.SecilenPara.ArkaYuzGorsel))
+                        {
+                            <img src="/image/buyuk-selcuklu/@Model.SecilenPara.ArkaYuzGorsel"
+                                 alt="@Model.SecilenPara.Ad - Arka yüz" />
+                        }
+                        else
+                        {
+                            <div class="coin-image-placeholder">
+                                <span>🏛</span>
+                                <p>Arka yüz görseli henüz eklenmedi.</p>
+                            </div>
+                        }
+                    </div>
+
+                    <h3>Arka Yüz</h3>
+                    <span>Reverse</span>
+                </div>
+
+            </section>
+
+            <!-- TARİHÎ AÇIKLAMA -->
+            <section class="coin-history-section">
+
+                <div class="section-heading">
+                    <h2>Paranın Tarihî Hikâyesi</h2>
+                </div>
+
+                <div class="coin-history-content">
+                    <p>@Model.SecilenPara.Aciklama</p>
+                </div>
+
+            </section>
+
+            <!-- TEKNİK ÖZELLİKLER -->
+            <section class="coin-specifications">
+
+                <div class="section-heading">
+                    <h2>Teknik Özellikler</h2>
+                </div>
+
+                <div class="specification-table">
+
+                    <div class="specification-row">
+                        <span>Devlet / Dönem</span>
+                        <strong>@Model.SecilenPara.Donem</strong>
+                    </div>
+
+                    <div class="specification-row">
+                        <span>Para Türü</span>
+                        <strong>@Model.SecilenPara.Tur</strong>
+                    </div>
+
+                    <div class="specification-row">
+                        <span>Maden</span>
+                        <strong>@Model.SecilenPara.Maden</strong>
+                    </div>
+
+                    <div class="specification-row">
+                        <span>Hükümdar</span>
+                        <strong>@Model.SecilenPara.Hukumdar</strong>
+                    </div>
+
+                    <div class="specification-row">
+                        <span>Basım Tarihi</span>
+                        <strong>@Model.SecilenPara.Tarih</strong>
+                    </div>
+
+                    <div class="specification-row">
+                        <span>Darphane</span>
+                        <strong>@Model.SecilenPara.Darphane</strong>
+                    </div>
+
+                    <div class="specification-row">
+                        <span>Ağırlık</span>
+                        <strong>@Model.SecilenPara.Agirlik</strong>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- KATALOĞA DÖN -->
+            <div class="detail-return">
+                <a href="/Index#koleksiyon">← Para Kataloğuna Dön</a>
+            </div>
+        }
+        else
+        {
+            <section class="not-found">
+                <h1>Para Bulunamadı</h1>
+                <p>Aradığın para kataloğumuzda bulunmuyor.</p>
+                <a href="/Index#koleksiyon">Kataloğa Dön</a>
+            </section>
+        }
+
+    </main>
+
+    <footer class="detail-footer">
+        <h3>🏛 ANTİK PARA</h3>
+        <p>Türk Para Tarihi Dijital Arşivi © 2026</p>
+    </footer>
+
+</body>
+</html>
